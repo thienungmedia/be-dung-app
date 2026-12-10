@@ -17,6 +17,5 @@ Vào [Releases](https://github.com/thienungmedia/be-dung-app/releases/latest), t
 
 Sau đó cứ dựng bình thường. Bé học ngầm khi anh/chị nghỉ tay hoặc tắt Premiere, và tự cập nhật khi có bản mới.
 
-Cần có `ffmpeg` (`brew install ffmpeg`); thiếu thì Bé sẽ nhắc.
 
 Mã nguồn để riêng tư. Có lỗi thì báo người quản lý Bé Dựng.
